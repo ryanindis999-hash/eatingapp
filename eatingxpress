@@ -1,0 +1,35 @@
+eatexpress-backend/
+├── config/
+│   └── database.js
+├── controllers/
+│   ├── authController.js
+│   ├── orderController.js
+│   ├── restaurantController.js
+│   └── userController.js
+├── middleware/
+│   ├── auth.js
+│   ├── errorHandler.js
+│   └── validation.js
+├── migrations/
+├── models/
+│   ├── index.js
+│   ├── MenuItem.js
+│   ├── Order.js
+│   ├── Restaurant.js
+│   └── User.js
+├── routes/
+│   ├── auth.js
+│   ├── orders.js
+│   ├── restaurants.js
+│   └── users.js
+├── seeders/
+├── tests/
+│   └── health.test.js
+├── .env.example
+├── .gitignore
+├── README.md
+├── Dockerfile
+├── docker-compose.yml
+├── jest.config.js
+├── package.json
+└── server.js
